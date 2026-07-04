@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-telegram-forwarder",
+  "version": "1.0.0",
+  "description": "Headless WhatsApp Web to Telegram forwarding worker with QR login, media forwarding, contact detection, and anti-flood protection.",
+  "main": "server1.js",
+  "scripts": {
+    "start": "node server1.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "qrcode": "^1.5.4",
+    "whatsapp-web.js": "^1.26.0"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  }
+}
